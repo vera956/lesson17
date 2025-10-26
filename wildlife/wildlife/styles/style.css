@@ -1,0 +1,153 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: transparent;
+    text-decoration: none;
+}
+
+.btn {
+    color: rgba(247, 247, 247, 1);
+    width: 160px;
+    height: 60px;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    background: transparent;
+    box-sizing: border-box;
+    border: 2px solid rgba(205, 99, 38, 1);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-style: normal;
+    color: rgba(247, 247, 247, 1);
+    background-color: rgba(2, 22, 11, 1);
+}
+
+.header__search {
+    width: 32px;
+    height: 32px;
+    background-image: url('../assets/images/search.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 1240px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 0 auto;
+}
+
+.header {
+    background-image: url(../assets/images/header-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 20px;
+    padding-bottom: 240px;
+
+}
+
+.header__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 120px;
+}
+
+.header__logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.header__logo-img {
+    width: 70px;
+    height: 60px;
+    background-image: url('../assets/images/logo.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.header__logo-name {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 60px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.header__menu-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.header__menu-sign-in:hover{
+    background-color:rgba(205, 99, 38, 1);
+}
+
+.header__menu-link {
+    color: rgba(247, 247, 247, 1);
+    font-family: Open Sans;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 60px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.header__information-title {
+    color: rgba(205, 99, 38, 1);
+    font-family: Open Sans;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 72px;
+    letter-spacing: 2px;
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.header__information-desc {
+    margin-bottom: 50px;
+    color: rgba(247, 247, 247, 1);
+    font-family: Open Sans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.header__search{
+    cursor: pointer;
+}
+.header__information {
+    max-width: 275px;
+}
+.header__information-donate-btn{
+    background-color:rgba(205, 99, 38, 1);
+    transition: all 0.3s ease-in-out;
+}
+.header__information-donate-btn:hover{
+    background: transparent;
+}
